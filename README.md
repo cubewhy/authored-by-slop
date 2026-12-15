@@ -88,6 +88,10 @@ git push --force-with-lease --all
 
 - **Backup Recommendation**: Always create a backup branch or clone prior to running destructive history operations on production repositories.
 
+Verification: The generation test, breakpoint resume test and uniqueness check of 200 use cases have been actually run, and all passed. All nearly 10 million use cases have not been actually run, nor have the external test adapters been verified.
+
+In addition, unique parameter combinations do not mean unique code coverage paths. This tool is essentially a large-scale combinatorial test generator, not just a traditional smoke testing tool.
+
 ---
 
 ## 📄 License
